@@ -1,0 +1,13 @@
+# 风电场运维数据智能体 —— 依赖
+#
+# 安装：pip install -r requirements.txt
+# 若环境无法联网，openpyxl 已放在 _vendor/ 目录，wf/loader.py 会自动加载。
+
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+plotly>=5.18
+streamlit>=1.30
+
+# 读取三门峡风电场 xlsx 所需（纯 Python 实现，也提供了 _vendor 兜底）
+openpyxl>=3.1
